@@ -1,0 +1,49 @@
+.servicios h2 {
+    font-family: "Story Script", sans-serif;
+    font-size: 60px;
+    color: blueviolet;
+
+
+
+
+}
+
+.servicios ul li {
+    font-size: 25px;
+
+}
+
+.contacto {
+    margin-left: 10%;
+}
+
+
+.contacto h2 {
+    font-family: "Story Script", sans-serif;
+    font-size: 60px;
+    color: blueviolet;
+
+
+}
+
+.contacto a {
+    font-size: 20px;
+    color: blueviolet;
+    text-decoration: none;
+
+}
+
+
+
+.contacto i {
+    font-size: 30px;
+}
+
+.formulario{
+    font-family: "Story Script", sans-serif;
+    font-size: 35px;
+    color: blueviolet;
+    text-decoration: none;
+    margin-left: 10%;
+    margin-top: 20px;
+}

@@ -1,0 +1,49 @@
+.columnas {
+    width: 100%;
+    margin-left: 50px;
+}
+
+.columnas img {
+
+    width: 200px;
+    height: auto;
+    border: 2px solid blueviolet;
+    padding: 5px;
+    margin-top: 150px;
+    margin-left: 40px;
+}
+
+nav ul {
+    list-style: none;
+    line-height: 80px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(91, 10, 166);
+
+}
+
+nav ul li a.activo {
+    background-color: rgb(225, 197, 245);
+}
+
+
+.nombre {
+    font-family: "Caveat Brush", cursive;
+    font-size: 55px;
+    margin-left: 50px;
+
+}
+
+.presentacion {
+
+    background-color: blueviolet;
+    color: white;
+    width: 300px;
+    height: 300px;
+    margin-left: 80px;
+    padding: 10px;
+    border-radius: 40px;
+    box-shadow: -20px 30px 5px rgb(57, 57, 57);
+}

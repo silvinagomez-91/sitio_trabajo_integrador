@@ -1,0 +1,17 @@
+.frekuency h2 {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(196, 144, 245);
+
+}
+
+.frekuency p {
+    margin-left: 20px;
+}
+
+.frekuency img {
+    width: 300px;
+    border: 2px solid blueviolet;
+    padding: 3px;
+    margin: 20px;
+}
