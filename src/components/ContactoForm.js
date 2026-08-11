@@ -5,7 +5,7 @@ export default function Contacto(){
     return(
         <form action="" method="" className="formulario">
                 <p>
-                    <label for="nombre">Nombre</label>
+                    <label>Nombre</label>
                     <input type="text" name=""/>
                 </p>
 
