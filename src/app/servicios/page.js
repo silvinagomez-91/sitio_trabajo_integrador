@@ -32,15 +32,15 @@ export default function Servicios(){
             <div className="contacto">
                 <h2>Contacto y plataformas</h2>
                 <ul>
-                    <li><i class="fa-brands fa-whatsapp"></i> 237 031328</li>
-                    <li><i class="fa-brands fa-instagram"></i><a href="https://www.instagram.com/elkouro_/"
+                    <li><i className="fa-brands fa-whatsapp"></i> 237 031328</li>
+                    <li><i className="fa-brands fa-instagram"></i><a href="https://www.instagram.com/elkouro_/"
                             target="_blank">elkouro_</a></li>
-                    <li><i class="fa-brands fa-instagram"></i><a
+                    <li><i className="fa-brands fa-instagram"></i><a
                             href="https://www.instagram.com/frekuency.rec/">frekuency.rec</a></li>
-                    <li><i class="fa-brands fa-tiktok"></i><a
+                    <li><i className="fa-brands fa-tiktok"></i><a
                             href="https://www.tiktok.com/@elkouro?_r=1&_t=ZS-96KvQsjfOnE">@elkouro</a></li>
-                    <li><i class="fa-brands fa-youtube"><a href="https://www.youtube.com/@ELKOURO">@elkouro</a></i></li>
-                    <li><i class="fa-brands fa-spotify"><a
+                    <li><i className="fa-brands fa-youtube"><a href="https://www.youtube.com/@ELKOURO">@elkouro</a></i></li>
+                    <li><i className="fa-brands fa-spotify"><a
                                 href="https://open.spotify.com/intl-es/artist/7oICntU1RMZhpqxE1CmehL">Kouro</a></i></li>
 
                 </ul>
