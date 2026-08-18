@@ -1,4 +1,5 @@
-import "@/styles/galeria.css"
+import "@/styles/novedades.css";
+import NovedadItem from "@/components/NovedadItem";
 
 export const metadata = {
   title: "Novedades",
@@ -6,8 +7,20 @@ export const metadata = {
 };
 
 
-export default function Novedades() {
+export default async function Novedades() {
+
+    const data = await fetch(`${process.env.API_BASE_URL}/api/novedades`, { cache: 'no-store' });
+    const novedades = await data.json();
+
     return (
-        <h1>Proximamente Novedades</h1>
+        <section className="holder">
+            <h1>Novedades</h1>
+
+            {
+                novedades.map(item => <NovedadItem key={item.id}
+                    title={item.servicios} subtitle={item.precioargentina} subtitle2={item.preciointernacional} /> )
+            }
+        </section>
+        
     )
 }

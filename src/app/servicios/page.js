@@ -49,7 +49,7 @@ export default function Servicios(){
 
             <div className="formulario">
                 <h2>Para enviar un mensaje:</h2>
-                <Contacto/>
+                <ContactoForm/>
             </div>
 
 
