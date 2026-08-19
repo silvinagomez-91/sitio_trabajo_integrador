@@ -29,7 +29,7 @@ export default function Contacto({ postUrl }) {
         setSending(true)
 
         const rawResponse = await fetch(postUrl, {
-            methood: 'POST',
+            method: 'POST',
             headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json'
@@ -47,25 +47,25 @@ export default function Contacto({ postUrl }) {
 
     return (
         <>
-            <form action="/contacto" method="post" onSubmit={handleSubmit} className="formulario">
+            <form action="/servicios" method="post" onSubmit={handleSubmit} className="formulario">
                 <p>
                     <label>Nombre</label>
                     <input type="text" name="nombre" value={formData.nombre} onChange={handleChange} />
                 </p>
 
                 <p>
-                    <label for="email">Email</label>
+                    <label>Email</label>
                     <input type="text" name="email" value={formData.email} onChange={handleChange} />
                 </p>
                 <p>
-                    <label for="telefono">Teléfono</label>
+                    <label>Teléfono</label>
                     <input type="text" name="telefono" value={formData.telefono} onChange={handleChange} />
                 </p>
                 <p>
-                    <label for="mensaje">Mensaje</label>
+                    <label>Mensaje</label>
                     <textarea name="mensaje" value={formData.mensaje} onChange={handleChange}></textarea>
                 </p>
-                <p class="acciones"><input type="submit" value="Enviar" /></p>
+                <p className="acciones"><input type="submit" value="Enviar" /></p>
             </form>
 
         {sending ? <p>Enviando...</p> : null}
