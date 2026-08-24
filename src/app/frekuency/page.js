@@ -16,8 +16,9 @@ export default function Frekuency(){
        
 
         <div>
-            <img src="imagenes/en estudio.jpeg" alt=""/>
-            <img src="imagenes/escritorio.jpeg" alt=""/>
+            <img src="imagenes/frek1.jpeg" alt="" />
+            <img src="imagenes/frek2.jpeg" alt=""/>
+            <img src="imagenes/frek3.jpeg" alt=""/>
 
         </div>
 
