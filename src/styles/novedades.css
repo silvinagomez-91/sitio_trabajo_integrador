@@ -1,0 +1,17 @@
+.holder p {
+    color: rgb(91, 10, 166);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-large;
+    background-color: rgb(209, 171, 245);
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: -20px 30px 5px rgb(57, 57, 57);
+}
+
+.holder {
+    margin: 30px;
+    display: flex;
+    justify-content: space-around;
+}

@@ -13,8 +13,9 @@ export default async function Novedades() {
     const novedades = await data.json();
 
     return (
+        
         <section className="holder">
-            <h1>Novedades</h1>
+            <p>Novedades</p>
 
             {
                 novedades.map(item => <NovedadItem key={item.id}

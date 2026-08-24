@@ -10,15 +10,10 @@ export default function Frekuency(){
          <main className="frekuency">
         <h2>Estudio de grabación freKuency</h2>
 
-        <p>Descripcion de lo que es el estudio</p>
-        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repellendus numquam eum aperiam dolores ab animi,
-            assumenda voluptate praesentium cupiditate cum quaerat facere magni corporis inventore nam, nulla veritatis
-            dicta odio!</p>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor earum excepturi nisi aperiam cumque harum
-            quisquam ducimus facere velit cum, blanditiis, quas qui, iusto consequatur vitae architecto beatae
-            laboriosam doloremque.</p>
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eos architecto, facere natus ut veniam magni
-            consequuntur reprehenderit, nam quos nisi rerum sed ea eius ratione in cumque enim vero cupiditate.</p>
+        <p>"freKuency rec" es un estudio de grabación de música urbana, donde se crea música, beats, grabaciones, composiciones y videoclips de trap, reggaeton, rkt, etc. Está ubicado en Moreno, Buenos Aires.  </p>
+        <p>Fue creado por Kouro, quien es el productor oficial del estudio. Se llevó a cabo en 2026 y ya están grabando muchos artistas, los cuales se llevan un master profesional y una entrega rápida de lo creado. </p>
+        <p>La agenda está abierta todos los meses y podes pedir tu turno en su instagram <a href="https://www.instagram.com/frekuency.rec/" target="_blank">@frekuency.rec</a> </p>
+       
 
         <div>
             <img src="imagenes/en estudio.jpeg" alt=""/>
